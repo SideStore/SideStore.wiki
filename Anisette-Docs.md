@@ -7,3 +7,7 @@ Provision, which loads the android library (and is used as the server for my pyt
 libhybris https://en.wikipedia.org/wiki/Hybris_(software)
 
 Blackwood 4NT -- Grand Slam Authentication for Windows NT (10): https://github.com/ionescu007/Blackwood-4NT
+
+How to load a private framework: https://www.zimperium.com/blog/dr-jekyll-and-mr-hide-how-covert-malware-made-it-into-apples-app-store/
+iTunesCloud.tbd framework: https://github.com/EthanRDoesMC/sdks/blob/2f350b3933de82fac53420c3bf7f0b33ab14b825/iPhoneOS14.0.sdk/System/Library/PrivateFrameworks/iTunesCloud.framework/iTunesCloud.tbd
+
